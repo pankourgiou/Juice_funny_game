@@ -1,0 +1,1 @@
+Make a juice bro! The game here is to mix flavour of fruits-->learn programming-->learn to live healthy-->learn the Alex grey cipher as much as possible and to be honest we pay 1.5 Euros for/like 6 vegetables(artichokes) that I don't eat...Juice/coffee normal costs is 2 Euros not 4-5-6 0.20 Euros is a Nescaffe on the kiosk...wtf!? I ...am not a bank!
